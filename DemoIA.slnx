@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MiPrimerBedrock/MiPrimerBedrock.csproj" />
+  <Project Path="MiPrimerPromptIA/MiPrimerPromptIA.csproj" />
+</Solution>
